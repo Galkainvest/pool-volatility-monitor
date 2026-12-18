@@ -1,0 +1,26 @@
+{
+  "ts": "2026-12-18T02:44:44+00:00",
+  "pools": [
+    {
+      "chain": "Base",
+      "pair": "ETH/USDC",
+      "volatility_24h_pct": 4.36,
+      "volume_24h_usd": 421624.66,
+      "fee_apr_est_pct": 12.87
+    },
+    {
+      "chain": "Arbitrum",
+      "pair": "ETH/USDT",
+      "volatility_24h_pct": 4.79,
+      "volume_24h_usd": 411347.73,
+      "fee_apr_est_pct": 6.6
+    },
+    {
+      "chain": "OP",
+      "pair": "WBTC/ETH",
+      "volatility_24h_pct": 1.71,
+      "volume_24h_usd": 1603705.76,
+      "fee_apr_est_pct": 13.98
+    }
+  ]
+}
